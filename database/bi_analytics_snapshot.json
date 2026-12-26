@@ -1,0 +1,288 @@
+{
+    "meta": {
+        "dataset": "Kaggle Online Retail Dataset (OnlineRetail.csv)",
+        "php_version": "8.4.4",
+        "timestamp": "2026-12-20 09:37:20"
+    },
+    "preprocessing": {
+        "raw_rows": 541909,
+        "cancelled_rows": 9288,
+        "invalid_qty_price": 2517,
+        "non_product_or_empty": 2314,
+        "clean_rows": 527790,
+        "unique_transactions": 19774,
+        "unique_products": 3999,
+        "avg_items_per_tx": 26.15,
+        "total_gross_revenue": 10283180.93,
+        "preprocessing_ms": 7820.81
+    },
+    "comparisons": [
+        {
+            "min_sup": 0.05,
+            "min_sup_pct": 5,
+            "min_count": 989,
+            "apriori_ms": 224.31,
+            "fpgrowth_ms": 288.54,
+            "speedup": 0.78,
+            "apriori_candidates": 4527,
+            "frequent_itemsets": 33,
+            "rules_count": 0,
+            "exact_match": true
+        },
+        {
+            "min_sup": 0.03,
+            "min_sup_pct": 3,
+            "min_count": 594,
+            "apriori_ms": 1007.44,
+            "fpgrowth_ms": 777.86,
+            "speedup": 1.3,
+            "apriori_candidates": 12646,
+            "frequent_itemsets": 142,
+            "rules_count": 14,
+            "exact_match": true
+        },
+        {
+            "min_sup": 0.02,
+            "min_sup_pct": 2,
+            "min_count": 396,
+            "apriori_ms": 2069.13,
+            "fpgrowth_ms": 1762.48,
+            "speedup": 1.17,
+            "apriori_candidates": 48910,
+            "frequent_itemsets": 384,
+            "rules_count": 60,
+            "exact_match": true
+        },
+        {
+            "min_sup": 0.015,
+            "min_sup_pct": 1.5,
+            "min_count": 297,
+            "apriori_ms": 4519.83,
+            "fpgrowth_ms": 3274.82,
+            "speedup": 1.38,
+            "apriori_candidates": 118239,
+            "frequent_itemsets": 728,
+            "rules_count": 207,
+            "exact_match": true
+        }
+    ],
+    "top_rules_02": [
+        {
+            "antecedent": "PINK REGENCY TEACUP AND SAUCER",
+            "consequent": "ROSES REGENCY TEACUP AND SAUCER + GREEN REGENCY TEACUP AND SAUCER",
+            "support": 0.0274,
+            "confidence": 0.7072,
+            "lift": 18.23,
+            "count": 541
+        },
+        {
+            "antecedent": "ROSES REGENCY TEACUP AND SAUCER + GREEN REGENCY TEACUP AND SAUCER",
+            "consequent": "PINK REGENCY TEACUP AND SAUCER",
+            "support": 0.0274,
+            "confidence": 0.7053,
+            "lift": 18.23,
+            "count": 541
+        },
+        {
+            "antecedent": "ROSES REGENCY TEACUP AND SAUCER + PINK REGENCY TEACUP AND SAUCER",
+            "consequent": "GREEN REGENCY TEACUP AND SAUCER",
+            "support": 0.0274,
+            "confidence": 0.9047,
+            "lift": 17.66,
+            "count": 541
+        },
+        {
+            "antecedent": "GREEN REGENCY TEACUP AND SAUCER",
+            "consequent": "ROSES REGENCY TEACUP AND SAUCER + PINK REGENCY TEACUP AND SAUCER",
+            "support": 0.0274,
+            "confidence": 0.5341,
+            "lift": 17.66,
+            "count": 541
+        },
+        {
+            "antecedent": "PINK REGENCY TEACUP AND SAUCER",
+            "consequent": "GREEN REGENCY TEACUP AND SAUCER",
+            "support": 0.032,
+            "confidence": 0.8261,
+            "lift": 16.13,
+            "count": 632
+        },
+        {
+            "antecedent": "GREEN REGENCY TEACUP AND SAUCER",
+            "consequent": "PINK REGENCY TEACUP AND SAUCER",
+            "support": 0.032,
+            "confidence": 0.6239,
+            "lift": 16.13,
+            "count": 632
+        },
+        {
+            "antecedent": "GREEN REGENCY TEACUP AND SAUCER + PINK REGENCY TEACUP AND SAUCER",
+            "consequent": "ROSES REGENCY TEACUP AND SAUCER",
+            "support": 0.0274,
+            "confidence": 0.856,
+            "lift": 15.89,
+            "count": 541
+        },
+        {
+            "antecedent": "ROSES REGENCY TEACUP AND SAUCER",
+            "consequent": "GREEN REGENCY TEACUP AND SAUCER + PINK REGENCY TEACUP AND SAUCER",
+            "support": 0.0274,
+            "confidence": 0.508,
+            "lift": 15.89,
+            "count": 541
+        },
+        {
+            "antecedent": "GARDENERS KNEELING PAD CUP OF TEA",
+            "consequent": "GARDENERS KNEELING PAD KEEP CALM",
+            "support": 0.0276,
+            "confidence": 0.7203,
+            "lift": 15.6,
+            "count": 546
+        },
+        {
+            "antecedent": "GARDENERS KNEELING PAD KEEP CALM",
+            "consequent": "GARDENERS KNEELING PAD CUP OF TEA",
+            "support": 0.0276,
+            "confidence": 0.598,
+            "lift": 15.6,
+            "count": 546
+        },
+        {
+            "antecedent": "REGENCY CAKESTAND 3 TIER + ROSES REGENCY TEACUP AND SAUCER",
+            "consequent": "GREEN REGENCY TEACUP AND SAUCER",
+            "support": 0.0206,
+            "confidence": 0.7771,
+            "lift": 15.17,
+            "count": 408
+        },
+        {
+            "antecedent": "REGENCY CAKESTAND 3 TIER + GREEN REGENCY TEACUP AND SAUCER",
+            "consequent": "ROSES REGENCY TEACUP AND SAUCER",
+            "support": 0.0206,
+            "confidence": 0.8016,
+            "lift": 14.88,
+            "count": 408
+        }
+    ],
+    "bi_summary": {
+        "monthly_trend": [
+            {
+                "month": "2010-12",
+                "revenue": 778008.36,
+                "orders": 1550
+            },
+            {
+                "month": "2011-01",
+                "revenue": 671992.41,
+                "orders": 1081
+            },
+            {
+                "month": "2011-02",
+                "revenue": 508952.87,
+                "orders": 1093
+            },
+            {
+                "month": "2011-03",
+                "revenue": 691265.94,
+                "orders": 1440
+            },
+            {
+                "month": "2011-04",
+                "revenue": 516309.79,
+                "orders": 1235
+            },
+            {
+                "month": "2011-05",
+                "revenue": 741275.74,
+                "orders": 1668
+            },
+            {
+                "month": "2011-06",
+                "revenue": 738876.88,
+                "orders": 1525
+            },
+            {
+                "month": "2011-07",
+                "revenue": 689397.74,
+                "orders": 1452
+            },
+            {
+                "month": "2011-08",
+                "revenue": 736667.22,
+                "orders": 1340
+            },
+            {
+                "month": "2011-09",
+                "revenue": 1030500.36,
+                "orders": 1818
+            },
+            {
+                "month": "2011-10",
+                "revenue": 1106686.49,
+                "orders": 2005
+            },
+            {
+                "month": "2011-11",
+                "revenue": 1457745.53,
+                "orders": 2751
+            },
+            {
+                "month": "2011-12",
+                "revenue": 615501.6,
+                "orders": 816
+            }
+        ],
+        "top_products": [
+            {
+                "product": "REGENCY CAKESTAND 3 TIER",
+                "revenue": 174484.74,
+                "qty": 13879
+            },
+            {
+                "product": "PAPER CRAFT , LITTLE BIRDIE",
+                "revenue": 168469.6,
+                "qty": 80995
+            },
+            {
+                "product": "WHITE HANGING HEART T-LIGHT HOLDER",
+                "revenue": 106292.77,
+                "qty": 37891
+            },
+            {
+                "product": "PARTY BUNTING",
+                "revenue": 99504.33,
+                "qty": 18295
+            },
+            {
+                "product": "JUMBO BAG RED RETROSPOT",
+                "revenue": 94340.05,
+                "qty": 48474
+            },
+            {
+                "product": "MEDIUM CERAMIC TOP STORAGE JAR",
+                "revenue": 81700.92,
+                "qty": 78033
+            },
+            {
+                "product": "RABBIT NIGHT LIGHT",
+                "revenue": 66964.99,
+                "qty": 30788
+            },
+            {
+                "product": "PAPER CHAIN KIT 50'S CHRISTMAS",
+                "revenue": 64952.29,
+                "qty": 19355
+            },
+            {
+                "product": "ASSORTED COLOUR BIRD ORNAMENT",
+                "revenue": 59094.93,
+                "qty": 36461
+            },
+            {
+                "product": "CHILLI LIGHTS",
+                "revenue": 54117.76,
+                "qty": 10306
+            }
+        ]
+    }
+}

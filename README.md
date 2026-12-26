@@ -1,13 +1,13 @@
-# Lapakin
+# Lapakin.com
 ### Platform Direktori Toko Lokal, Katalog Produk, Keranjang Belanja, dan Pemesanan WhatsApp
 
-> **Slogan:** *“Lapakin — Temukan Tokonya, Pilih Barangnya, Pesan via WhatsApp.”*
+> **Slogan:** *“Lapakin.com — Temukan Tokonya, Pilih Barangnya, Pesan via WhatsApp.”*
 
 ---
 
-## 1. TENTANG LAPAKIN
+## 1. TENTANG LAPAKIN.COM
 
-**Lapakin** adalah platform web modern untuk membantu masyarakat menemukan toko fisik (*offline*) di sekitarnya, melihat katalog produk lengkap, menyusun daftar belanja di keranjang, dan meneruskan pesanan resmi ke nomor WhatsApp pemilik toko.
+**Lapakin.com** adalah platform web modern untuk membantu masyarakat menemukan toko fisik (*offline*) di sekitarnya, melihat katalog produk lengkap, menyusun daftar belanja di keranjang, dan meneruskan pesanan resmi ke nomor WhatsApp pemilik toko.
 
 Lapakin dirancang khusus untuk toko kelontong, toko sembako, toko pakaian, toko elektronik, perlengkapan rumah tangga, toko bangunan, dan usaha kuliner lokal (UMKM) agar mudah ditemukan secara online tanpa dibebani sistem komisi atau kerumitan pembayaran online.
 
@@ -168,7 +168,7 @@ Jika ingin melakukan impor manual:
    - `database/wilayah.sql`
    - `database/seed.sql`
 
-### Langkah 4: Buka Website Lapakin
+### Langkah 4: Buka Website Lapakin.com
 Akses aplikasi di browser:
 ```text
 http://localhost/lapakin/

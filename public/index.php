@@ -17,6 +17,7 @@ require_once __DIR__ . '/../app/models/Store.php';
 require_once __DIR__ . '/../app/models/Product.php';
 require_once __DIR__ . '/../app/models/Cart.php';
 require_once __DIR__ . '/../app/models/Order.php';
+require_once __DIR__ . '/../app/models/Analytics.php';
 
 // Determine requested route
 if (isset($_GET['route']) && $_GET['route'] !== '') {
@@ -713,6 +714,13 @@ if (str_starts_with($route, 'admin/')) {
         ];
         $orders = Order::getAllForAdmin($filters, $page, 25);
         view('admin/orders/index', compact('orders'), 'admin');
+        exit;
+    }
+
+    if ($route === 'admin/analytics') {
+        $localBi = Analytics::getLocalBiSummary();
+        $mba = Analytics::getMarketBasketSnapshot();
+        view('admin/analytics', compact('localBi', 'mba'), 'admin');
         exit;
     }
 }
